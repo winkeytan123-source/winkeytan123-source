@@ -180,7 +180,7 @@ DataSearch is an enterprise-oriented natural-language data query assistant. It t
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=winkeytan123-source&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="Tan Yongjie's GitHub statistics" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=winkeytan123-source&layout=compact&hide_border=true&theme=tokyonight" alt="Tan Yongjie's top languages" />
 
-[![Tan Yongjie's activity graph](https://github-readme-activity-graph.vercel.app/graph?username=winkeytan123-source&theme=tokyo-night&hide_border=true)](https://github.com/winkeytan123-source)
+[![Tan Yongjie's activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=winkeytan123-source&theme=tokyo-night&hide_border=true)](https://github.com/winkeytan123-source)
 
 </div>
 
