@@ -1,6 +1,5 @@
 <div align="center">
 
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:14b8a6&height=190&section=header&text=Tan%20Yongjie&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38" alt="Tan Yongjie profile banner" />
 
 # 谭永杰 · Tan Yongjie
@@ -16,7 +15,6 @@
 </div>
 
 <div align="center">
-
 
 > I build systems that make AI agents more reliable, inspectable and useful in real engineering workflows.
 
@@ -39,21 +37,45 @@ My current research focuses on **defect inspection foundation models**, with an 
 
 <div align="center">
 
-
-| Area              | Topics                                                       |
-| ----------------- | ------------------------------------------------------------ |
-| Industrial AI     | Defect inspection foundation models, visual quality inspection, multimodal learning |
-| Agent systems     | Agent memory, context management, checkpoint/resume, tool calling, run trace |
+| Area | Topics |
+|---|---|
+| Industrial AI | Defect inspection foundation models, visual quality inspection, multimodal learning |
+| Agent systems | Agent memory, context management, checkpoint/resume, tool calling, run trace |
 | Knowledge systems | RAG, hybrid retrieval, provenance, durable truth, preference governance |
-| Evaluation        | Agent benchmarks, regression harnesses, long-context evaluation, failure analysis |
+| Evaluation | Agent benchmarks, regression harnesses, long-context evaluation, failure analysis |
 
 </div>
 
+## Research output
+
+### Identification of pain-related long non-coding RNAs for pulpitis prediction
+
+[![Journal article](https://img.shields.io/badge/Clinical%20Oral%20Investigations-2025-2563eb?style=flat-square)](https://link.springer.com/article/10.1007/s00784-025-06164-0)
+[![DOI](https://img.shields.io/badge/DOI-10.1007%2Fs00784--025--06164--0-0f766e?style=flat-square)](https://doi.org/10.1007/s00784-025-06164-0)
+
+**Clinical Oral Investigations**, Volume 29, Article 75 · Published January 2025
+
+**Role** · Co-first author with Ying He. The author contribution statement credits Yongjie Tan with computational analysis and participation in the original draft.
+
+This study used bioinformatics analysis of RNA-sequencing data from normal and pulpitis samples to identify pain-related long non-coding RNAs and construct a prediction signature for pulpitis.
+
+During undergraduate studies, participated in this bioinformatics research, focusing on the screening of lncRNAs associated with pulpitis pain, the construction of predictive models, and the analysis of potential regulatory mechanisms.
+
+- Identified **1,830 differential RNAs** and seven co-expressed modules using differential analysis and WGCNA.
+- Used hypergeometric testing and functional enrichment analysis to identify the pain-related module and its immune-response and differentiation pathways.
+- Built an lncRNA-based classification model with LASSO, and used consensus clustering and GSVA to characterize pulpitis progression subtypes.
+- Found that **LINC00426** and **MIR181A2HG** achieved a reported ROC-AUC of **1.0** in the classification model.
+- Constructed an miRNA-mRNA-lncRNA regulatory network and identified **GATA3** and the **NF-kappa B signaling pathway** as candidate regulatory mechanisms.
+
+**Methods** · RNA-seq · Differential expression analysis · WGCNA · LASSO · Consensus clustering · GSVA · lncRNA-miRNA-mRNA network · Bioinformatics
+
+**Paper** · [Read the article on Springer Nature](https://link.springer.com/article/10.1007/s00784-025-06164-0)
+
 ## Education
 
-| Degree                                            | Institution                                               | Period            |
-| ------------------------------------------------- | --------------------------------------------------------- | ----------------- |
-| **M.Eng. in Control Engineering**                 | Guangdong University of Technology · School of Automation | 2025.09 – 2028.06 |
+| Degree | Institution | Period |
+|---|---|---|
+| **M.Eng. in Control Engineering** | Guangdong University of Technology · School of Automation | 2025.09 – 2028.06 |
 | **B.Sc. in Data Science and Big Data Technology** | Guangdong University of Technology · School of Automation | 2021.09 – 2025.06 |
 
 ## Experience
@@ -87,7 +109,6 @@ Tera is a local code-agent harness for model integration, tool execution, contex
 <details>
 <summary><b>What I built</b></summary>
 
-
 - Designed the agent harness architecture and unified model adapters, tool execution, conversation state and checkpoint recovery into a replayable execution path.
 - Supported seven tool classes and three execution workflows.
 - Added layered context management and budget-aware compression across 12 context groups. Average prompt length decreased from **7,082** to **5,664** tokens, with **16.19%** average compression and **33.28%** maximum compression.
@@ -95,6 +116,7 @@ Tera is a local code-agent harness for model integration, tool execution, contex
 - Implemented checkpoint and resume across context overflow, interrupted execution and workspace migration. Workspace drift recognition reached **100%** across 10 recovery scenarios.
 - Added tool safety and execution governance with parameter validation, workspace isolation, high-risk approval and duplicate-call interception.
 - Built a layered evaluation loop covering runtime stability, modular gains and recovery boundaries, with fixed benchmarks and regression paths.
+- On fixed regression tasks, maintained **100% pass rate**, **100% budget completion** and **100% verifier pass rate**.
 
 </details>
 
@@ -109,10 +131,10 @@ DataSearch is an enterprise-oriented natural-language data query assistant. It t
 <details>
 <summary><b>What I built</b></summary>
 
-
 - Designed a LangGraph state-driven NL2SQL workflow with a **12-node DAG** covering intent parsing, schema selection, SQL generation, validation and execution.
 - Built hybrid schema retrieval with Qdrant vector search and Elasticsearch full-text search to reduce field mismatch and enum hallucination.
 - Added LLM reranking and SQL self-correction with AST checks and five safety rules. The self-correction loop improved single-pass SQL performance by **30.84%**.
+- The retrieval and reranking path reached **100% accuracy** on the reported evaluation set, with **96.07% average recall**.
 - Added a data flywheel that classifies **22 failure types**, collects failure cases and feeds verified corrections back into evaluation.
 - Delivered an end-to-end service with FastAPI, asynchronous Uvicorn, Vue 3, Server-Sent Events and Docker.
 
@@ -154,7 +176,6 @@ DataSearch is an enterprise-oriented natural-language data query assistant. It t
 
 <div align="center">
 
-
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=winkeytan123-source&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="Tan Yongjie's GitHub statistics" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=winkeytan123-source&layout=compact&hide_border=true&theme=tokyonight" alt="Tan Yongjie's top languages" />
 
@@ -173,7 +194,6 @@ DataSearch is an enterprise-oriented natural-language data query assistant. It t
 - Research and collaboration · Please open an issue or discussion in the relevant repository
 
 <div align="center">
-
 
 ### Thanks for visiting my profile 👋
 
