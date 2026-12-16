@@ -1,5 +1,6 @@
 <div align="center">
 
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:14b8a6&height=190&section=header&text=Tan%20Yongjie&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38" alt="Tan Yongjie profile banner" />
 
 # 谭永杰 · Tan Yongjie
@@ -15,6 +16,7 @@
 </div>
 
 <div align="center">
+
 
 > I build systems that make AI agents more reliable, inspectable and useful in real engineering workflows.
 
@@ -37,12 +39,13 @@ My current research focuses on **defect inspection foundation models**, with an 
 
 <div align="center">
 
-| Area | Topics |
-|---|---|
-| Industrial AI | Defect inspection foundation models, visual quality inspection, multimodal learning |
-| Agent systems | Agent memory, context management, checkpoint/resume, tool calling, run trace |
+
+| Area              | Topics                                                       |
+| ----------------- | ------------------------------------------------------------ |
+| Industrial AI     | Defect inspection foundation models, visual quality inspection, multimodal learning |
+| Agent systems     | Agent memory, context management, checkpoint/resume, tool calling, run trace |
 | Knowledge systems | RAG, hybrid retrieval, provenance, durable truth, preference governance |
-| Evaluation | Agent benchmarks, regression harnesses, long-context evaluation, failure analysis |
+| Evaluation        | Agent benchmarks, regression harnesses, long-context evaluation, failure analysis |
 
 </div>
 
@@ -73,9 +76,9 @@ During undergraduate studies, participated in this bioinformatics research, focu
 
 ## Education
 
-| Degree | Institution | Period |
-|---|---|---|
-| **M.Eng. in Control Engineering** | Guangdong University of Technology · School of Automation | 2025.09 – 2028.06 |
+| Degree                                            | Institution                                               | Period            |
+| ------------------------------------------------- | --------------------------------------------------------- | ----------------- |
+| **M.Eng. in Control Engineering**                 | Guangdong University of Technology · School of Automation | 2025.09 – 2028.06 |
 | **B.Sc. in Data Science and Big Data Technology** | Guangdong University of Technology · School of Automation | 2021.09 – 2025.06 |
 
 ## Experience
@@ -109,6 +112,7 @@ Tera is a local code-agent harness for model integration, tool execution, contex
 <details>
 <summary><b>What I built</b></summary>
 
+
 - Designed the agent harness architecture and unified model adapters, tool execution, conversation state and checkpoint recovery into a replayable execution path.
 - Supported seven tool classes and three execution workflows.
 - Added layered context management and budget-aware compression across 12 context groups. Average prompt length decreased from **7,082** to **5,664** tokens, with **16.19%** average compression and **33.28%** maximum compression.
@@ -130,6 +134,7 @@ DataSearch is an enterprise-oriented natural-language data query assistant. It t
 
 <details>
 <summary><b>What I built</b></summary>
+
 
 - Designed a LangGraph state-driven NL2SQL workflow with a **12-node DAG** covering intent parsing, schema selection, SQL generation, validation and execution.
 - Built hybrid schema retrieval with Qdrant vector search and Elasticsearch full-text search to reduce field mismatch and enum hallucination.
@@ -177,6 +182,7 @@ DataSearch is an enterprise-oriented natural-language data query assistant. It t
 
 <div align="center">
 
+
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=winkeytan123-source&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="Tan Yongjie's GitHub statistics" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=winkeytan123-source&layout=compact&hide_border=true&theme=tokyonight" alt="Tan Yongjie's top languages" />
 
@@ -192,9 +198,11 @@ DataSearch is an enterprise-oriented natural-language data query assistant. It t
 ## Contact
 
 - GitHub · [@winkeytan123-source](https://github.com/winkeytan123-source)
+- Email · 3106269684@qq.com
 - Research and collaboration · Please open an issue or discussion in the relevant repository
 
 <div align="center">
+
 
 ### Thanks for visiting my profile 👋
 
